@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Вантажники, транспорт, такелажні роботи та вивіз будівельного сміття у Харкові.">
+    <meta name="theme-color" content="#101d2b">
+    <title>Вантажні послуги Харків</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container nav">
+            <a class="logo" href="#home" aria-label="Вантажні послуги Харків — на головну">
+                <span class="logo-mark">VH</span>
+                <span class="logo-name">
+                    ВАНТАЖНІ ПОСЛУГИ
+                    <span class="logo-city">ХАРКІВ</span>
+                </span>
+            </a>
+
+            <nav class="nav-links" aria-label="Головна навігація">
+                <a href="#services" data-i18n="nav_services">Послуги</a>
+                <a href="#workers" data-i18n="nav_workers">Вантажники</a>
+                <a href="#transport" data-i18n="nav_transport">Транспорт</a>
+                <a href="#extras" data-i18n="nav_extras">Додаткові роботи</a>
+                <a href="#contacts" data-i18n="nav_contacts">Контакти</a>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="language-switch" aria-label="Вибір мови">
+                    <button class="lang active" type="button" data-lang="uk">UA</button>
+                    <span>/</span>
+                    <button class="lang" type="button" data-lang="ru">RU</button>
+                </div>
+                <!-- ЗАМІНІТЬ НОМЕР У ПОСИЛАННІ ТА ТЕКСТІ НА СВІЙ ПЕРШИЙ НОМЕР -->
+                <a class="header-phone" href="tel:+380000000001">+38 (066) 755-34-84</a>
+            </div>
+
+            <button class="menu-btn" type="button" aria-label="Відкрити меню" aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-pattern"></div>
+            <div class="container hero-layout">
+                <div class="hero-copy">
+                    <span class="eyebrow" data-i18n="hero_tag">ВАНТАЖНІ ПОСЛУГИ У ХАРКОВІ</span>
+                    <h1 data-i18n="hero_title">
+                        Важка робота —<br>
+                        <em>наша справа.</em>
+                    </h1>
+                    <p data-i18n="hero_text">
+                        Вантажники, транспорт, такелажні роботи та вивіз будівельного сміття.
+                        Допоможемо організувати роботу — від перенесення меблів до перевезення
+                        великогабаритних вантажів.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a class="button button-primary" href="#contacts" data-i18n="hero_cta">
+                            Замовити послуги <span>↗</span>
+                        </a>
+                        <a class="button button-secondary" href="#transport" data-i18n="hero_more">
+                            Переглянути транспорт
+                        </a>
+                    </div>
+
+                    <div class="hero-meta">
+                        <span class="status-dot"></span>
+                        <span data-i18n="hero_note">Харків та околиці • Вантажники й транспорт за запитом</span>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <!-- ФОТО МАШИНИ: замініть URL на власне фото автомобіля -->
+                    <img
+                        src="C:\Users\danii\OneDrive\Desktop\gruzchiki_kharkiv_site\images\gazel-46.webp"
+                        alt="Вантажний автомобіль з вантажним кузовом"
+                    >
+                    <div class="hero-visual-shade"></div>
+                    <div class="hero-photo-label">
+                        <span class="photo-label-top" data-i18n="hero_photo_label">ТРАНСПОРТ ДЛЯ ВАШИХ ЗАВДАНЬ</span>
+                        <strong data-i18n="hero_photo_title">Підберемо потрібний варіант</strong>
+                    </div>
+                    <div class="hero-stamp">
+                        <span>2 т</span>
+                        <small data-i18n="hero_stamp">ВАНТАЖОПІДЙОМНІСТЬ</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container hero-bottom">
+                <span>01 / 04</span>
+                <span data-i18n="scroll_hint">ПРОКРУТІТЬ, ЩОБ ДІЗНАТИСЯ БІЛЬШЕ ↓</span>
+            </div>
+        </section>
+
+        <section class="section services-section" id="services">
+            <div class="container">
+                <div class="section-heading heading-row">
+                    <div>
+                        <span class="eyebrow" data-i18n="services_label">ЩО МИ ПРОПОНУЄМО</span>
+                        <h2 data-i18n="services_title">Комплексна допомога<br><em>для ваших задач.</em></h2>
+                    </div>
+                    <p data-i18n="services_intro">
+                        Можна замовити окремо вантажників, транспорт або додаткові роботи.
+                        Уточнюємо задачу, час та потрібний формат заздалегідь.
+                    </p>
+                </div>
+
+                <div class="service-grid">
+                    <article class="service-card">
+                        <span class="service-number">01</span>
+                        <div class="service-icon">↗</div>
+                        <h3 data-i18n="service1_title">Вантажники</h3>
+                        <p data-i18n="service1_text">
+                            Підйом, спуск, перенесення, завантаження та розвантаження меблів,
+                            техніки, коробок та інших речей.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <span class="service-number">02</span>
+                        <div class="service-icon">▰</div>
+                        <h3 data-i18n="service2_title">Транспорт</h3>
+                        <p data-i18n="service2_text">
+                            Газелі різного розміру, Mercedes із гідробортом та роклою,
+                            КАМАЗ для вивезення будівельного сміття.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <span class="service-number">03</span>
+                        <div class="service-icon">◇</div>
+                        <h3 data-i18n="service3_title">Такелажні роботи</h3>
+                        <p data-i18n="service3_text">
+                            Переміщення важких і габаритних предметів. Вартість залежить
+                            від ваги та умов виконання робіт.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <span class="service-number">04</span>
+                        <div class="service-icon">▤</div>
+                        <h3 data-i18n="service4_title">Будівельне сміття</h3>
+                        <p data-i18n="service4_text">
+                            Фасування сміття в мішки та організація вивезення.
+                            КАМАЗ — до 300 мішків, обсяг уточнюйте під час замовлення.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section workers-section" id="workers">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-i18n="workers_label">ПОСЛУГИ ВАНТАЖНИКІВ</span>
+                    <h2 data-i18n="workers_title">Потрібна допомога<br><em>з перенесенням?</em></h2>
+                    <p data-i18n="workers_desc">
+                        Оберіть потрібну кількість працівників. Мінімальний час замовлення
+                        залежить від обраного формату.
+                    </p>
+                </div>
+
+                <div class="price-grid">
+                    <article class="price-card">
+                        <span class="price-number">01 / PERSON</span>
+                        <h3 data-i18n="worker1_title">Один вантажник</h3>
+                        <div class="price-value">350 <small data-i18n="hour">грн / год</small></div>
+                        <p data-i18n="worker1_desc">Мінімальне замовлення — 2 години.</p>
+                        <a class="text-link" href="#contacts" data-i18n="order_link">Замовити ↗</a>
+                    </article>
+
+                    <article class="price-card price-card-featured">
+                        <span class="price-number">02 / TEAM</span>
+                        <h3 data-i18n="worker2_title">Пара вантажників</h3>
+                        <div class="price-value">300 <small data-i18n="hour">грн / год</small></div>
+                        <p data-i18n="worker2_desc">Мінімальне замовлення — 2 години.</p>
+                        <a class="text-link" href="#contacts" data-i18n="order_link">Замовити ↗</a>
+                    </article>
+
+                    <article class="price-card">
+                        <span class="price-number">03 / CREW</span>
+                        <h3 data-i18n="worker3_title">Бригада вантажників</h3>
+                        <div class="price-value">350 <small data-i18n="hour">грн / год</small></div>
+                        <p data-i18n="worker3_desc">Мінімальне замовлення — 3 години.</p>
+                        <a class="text-link" href="#contacts" data-i18n="order_link">Замовити ↗</a>
+                    </article>
+                </div>
+
+                <p class="section-note" data-i18n="worker_note">
+                    Ціни вказані за годину роботи. Кількість працівників та деталі замовлення
+                    погоджуються заздалегідь.
+                </p>
+            </div>
+        </section>
+
+        <section class="section transport-section" id="transport">
+            <div class="container">
+                <div class="section-heading transport-heading">
+                    <span class="eyebrow" data-i18n="transport_label">НАШ ТРАНСПОРТ</span>
+                    <h2 data-i18n="transport_title">Машина під<br><em>ваше завдання.</em></h2>
+                    <p data-i18n="transport_desc">
+                        Оберіть відповідний автомобіль за розміром кузова та вантажопідйомністю.
+                        Для погодження деталей зв'яжіться з нами.
+                    </p>
+                </div>
+
+                <div class="truck-grid">
+                    <article class="truck-card">
+                        <div class="truck-image">
+                            <!-- ФОТО ГАЗЕЛІ 4,2 М: замініть URL на власне фото -->
+                            <img src="C:\Users\danii\OneDrive\Desktop\gruzchiki_kharkiv_site\images\gazel-42.webp" alt="Газель із вантажним кузовом" loading="lazy">
+                            <span class="truck-capacity">2 т</span>
+                        </div>
+                        <div class="truck-content">
+                            <span class="truck-category">01 / GAZELLE</span>
+                            <h3 data-i18n="truck1_title">Газель 4,2 м</h3>
+                            <div class="truck-price">700 <small data-i18n="hour">грн / год</small></div>
+                            <p class="minimum-order" data-i18n="truck_min2">Мінімальне замовлення — 2 години.</p>
+                            <div class="spec-grid">
+                                <div><span data-i18n="height">Висота</span><strong>2,2 м</strong></div>
+                                <div><span data-i18n="length">Довжина</span><strong>4,2 м</strong></div>
+                                <div><span data-i18n="width">Ширина</span><strong>2,1 м</strong></div>
+                                <div><span data-i18n="capacity">Вантажопідйомність</span><strong data-i18n="up_to_2t">до 2 т</strong></div>
+                            </div>
+                            <a href="#contacts" class="text-link" data-i18n="order_truck">Замовити транспорт ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="truck-card">
+                        <div class="truck-image">
+                            <!-- ФОТО ГАЗЕЛІ 4,6 М: замініть URL на власне фото -->
+                            <img src="C:\Users\danii\OneDrive\Desktop\gruzchiki_kharkiv_site\images\gazel-46.webp" alt="Газель із подовженим вантажним кузовом" loading="lazy">
+                            <span class="truck-capacity">2 т</span>
+                        </div>
+                        <div class="truck-content">
+                            <span class="truck-category">02 / GAZELLE</span>
+                            <h3 data-i18n="truck2_title">Газель 4,6 м • 5 місць</h3>
+                            <div class="truck-price">700 <small data-i18n="hour">грн / год</small></div>
+                            <p class="minimum-order" data-i18n="truck_min2">Мінімальне замовлення — 2 години.</p>
+                            <div class="spec-grid">
+                                <div><span data-i18n="height">Висота</span><strong>2,2 м</strong></div>
+                                <div><span data-i18n="length">Довжина</span><strong>4,6 м</strong></div>
+                                <div><span data-i18n="width">Ширина</span><strong>2,15 м</strong></div>
+                                <div><span data-i18n="capacity">Вантажопідйомність</span><strong data-i18n="up_to_2t">до 2 т</strong></div>
+                            </div>
+                            <a href="#contacts" class="text-link" data-i18n="order_truck">Замовити транспорт ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="truck-card">
+                        <div class="truck-image">
+                            <!-- ФОТО MERCEDES З ГІДРОБОРТОМ: замініть URL на власне фото -->
+                            <img src="C:\Users\danii\OneDrive\Desktop\gruzchiki_kharkiv_site\images\mercedes.webp" alt="Вантажний Mercedes із гідробортом" loading="lazy">
+                            <span class="truck-capacity">до 5 т</span>
+                        </div>
+                        <div class="truck-content">
+                            <span class="truck-category">03 / MERCEDES</span>
+                            <h3 data-i18n="truck3_title">Mercedes • гідроборт • рокла</h3>
+                            <div class="truck-price">1200 <small data-i18n="hour">грн / год</small></div>
+                            <p class="minimum-order" data-i18n="truck_min2">Мінімальне замовлення — 2 години.</p>
+                            <div class="spec-grid">
+                                <div><span data-i18n="height">Висота</span><strong>2,45 м</strong></div>
+                                <div><span data-i18n="length">Довжина</span><strong>5,8 м</strong></div>
+                                <div><span data-i18n="width">Ширина</span><strong>2,45 м</strong></div>
+                                <div><span data-i18n="capacity">Вантажопідйомність</span><strong data-i18n="up_to_5t">до 5 т</strong></div>
+                            </div>
+                            <a href="#contacts" class="text-link" data-i18n="order_truck">Замовити транспорт ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="truck-card">
+                        <div class="truck-image">
+                            <!-- ФОТО КАМАЗА: замініть URL на власне фото -->
+                            <img src="C:\Users\danii\OneDrive\Desktop\gruzchiki_kharkiv_site\images\kamaz.webp" alt="Самоскид для вивезення будівельного сміття" loading="lazy">
+                            <span class="truck-capacity" data-i18n="waste_badge">Вивіз сміття</span>
+                        </div>
+                        <div class="truck-content">
+                            <span class="truck-category">04 / KAMAZ</span>
+                            <h3 data-i18n="truck4_title">КАМАЗ для будівельного сміття</h3>
+                            <div class="truck-price"><span data-i18n="from">від</span> 3500 <small data-i18n="uah">грн</small></div>
+                            <p class="minimum-order" data-i18n="kamaz_desc">
+                                Вартість вивезення — від 3500 грн. Обсяг — до 300 мішків.
+                            </p>
+                            <div class="spec-grid">
+                                <div><span data-i18n="height">Висота</span><strong>2,2 м</strong></div>
+                                <div><span data-i18n="length">Довжина</span><strong>6,7 м</strong></div>
+                                <div><span data-i18n="width">Ширина</span><strong>2,44 м</strong></div>
+                                <div><span data-i18n="capacity">Обсяг</span><strong data-i18n="up_to_300">до 300 мішків</strong></div>
+                            </div>
+                            <a href="#contacts" class="text-link" data-i18n="order_truck">Замовити транспорт ↗</a>
+                        </div>
+                    </article>
+                </div>
+
+                <p class="section-note" data-i18n="transport_note">
+                    Габарити та вантажопідйомність зазначені за наданими даними.
+                    Уточніть параметри вантажу та умови під'їзду перед замовленням.
+                </p>
+            </div>
+        </section>
+
+        <section class="section extras-section" id="extras">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-i18n="extras_label">ДОДАТКОВІ РОБОТИ</span>
+                    <h2 data-i18n="extras_title">Додаткові послуги<br><em>за вашим запитом.</em></h2>
+                </div>
+
+                <div class="extras-grid">
+                    <article class="extra-card">
+                        <span class="extra-number">01</span>
+                        <h3 data-i18n="rigging_title">Такелажні роботи</h3>
+                        <div class="extra-price"><span data-i18n="from">від</span> 10 <small data-i18n="per_kg">грн / кг</small></div>
+                        <p data-i18n="rigging_desc">
+                            Переміщення важких предметів. Вартість від 10 грн за 1 кг.
+                            Остаточна оцінка після уточнення задачі.
+                        </p>
+                    </article>
+
+                    <article class="extra-card">
+                        <span class="extra-number">02</span>
+                        <h3 data-i18n="bagging_title">Фасування будівельного сміття</h3>
+                        <div class="extra-price"><span data-i18n="from">від</span> 10 <small data-i18n="per_bag">грн / мішок</small></div>
+                        <p data-i18n="bagging_desc">
+                            Зберемо та розфасуємо будівельне сміття в мішки.
+                            Ціна вказана за один мішок.
+                        </p>
+                    </article>
+
+                    <article class="extra-card">
+                        <span class="extra-number">03</span>
+                        <h3 data-i18n="floor_title">Підйом без ліфта</h3>
+                        <div class="extra-price">15 <small data-i18n="per_floor">грн / поверх</small></div>
+                        <p data-i18n="floor_desc">
+                            Доплата 15 грн за поверх при підйомі без ліфта або за відсутності електропостачання.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contacts-section" id="contacts">
+            <div class="container contacts-layout">
+                <div class="contacts-copy">
+                    <span class="eyebrow" data-i18n="contact_label">ЗВ'ЯЖІТЬСЯ З НАМИ</span>
+                    <h2 data-i18n="contact_title">Обговоримо ваше<br><em>замовлення.</em></h2>
+                    <p data-i18n="contact_text">
+                        Розкажіть, що потрібно зробити, де та коли. Допоможемо підібрати
+                        вантажників, транспорт або додаткові роботи під вашу задачу.
+                    </p>
+                    <div class="contact-list">
+                        <!-- ЗАМІНІТЬ ОБИДВА НОМЕРИ НА СВОЇ. Номер у href має бути без пробілів. -->
+                        <a class="contact-item" href="tel:+380956362698">
+                            <span class="contact-icon">☎</span>
+                            <span class="contact-text">
+                                <small data-i18n="phone_one">ТЕЛЕФОН 1</small>
+                                <strong>+38 (095) 636-26-98</strong>
+                            </span>
+                            <span class="contact-arrow">↗</span>
+                        </a>
+
+                        <a class="contact-item" href="tel:+380667553484">
+                            <span class="contact-icon">☎</span>
+                            <span class="contact-text">
+                                <small data-i18n="phone_two">ТЕЛЕФОН 2</small>
+                                <strong>+38 (066) 755-34-84</strong>
+                            </span>
+                            <span class="contact-arrow">↗</span>
+                        </a>
+
+                        <!-- ЗАМІНІТЬ your_username НА СВІЙ TELEGRAM USERNAME -->
+                        <a class="contact-item" href="https://t.me/kha_gruz" target="_blank" rel="noopener noreferrer">
+                            <span class="contact-icon">✈</span>
+                            <span class="contact-text">
+                                <small>TELEGRAM</small>
+                                <strong data-i18n="telegram_link">Написати в Telegram</strong>
+                            </span>
+                            <span class="contact-arrow">↗</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-panel">
+                    <div class="panel-topline">
+                        <span data-i18n="panel_label">ЗАМОВЛЕННЯ ПОСЛУГ</span>
+                        <span class="panel-indicator"></span>
+                    </div>
+                    <div class="panel-symbol">VH<span>+</span></div>
+                    <h3 data-i18n="panel_title">Потрібні вантажники<br>або транспорт?</h3>
+                    <p data-i18n="panel_text">
+                        Зателефонуйте або напишіть у Telegram. Уточнимо деталі,
+                        обсяг робіт та погодимо вартість.
+                    </p>
+                    <div class="panel-contact-hint" data-i18n="panel_hint">
+                        Контактні дані — поруч. Оберіть зручний спосіб зв'язку.
+                    </div>
+                    <div class="panel-footer" data-i18n="panel_footer">ХАРКІВ ТА ОКОЛИЦІ</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <a class="logo footer-logo" href="#home">
+                <span class="logo-mark">VH</span>
+                <span class="logo-name">ВАНТАЖНІ ПОСЛУГИ<span class="logo-city">ХАРКІВ</span></span>
+            </a>
+            <p data-i18n="footer_text">Вантажники, транспорт та допоміжні роботи у Харкові.</p>
+            <span class="copyright">© <span id="year"></span> <span data-i18n="footer_rights">Усі права захищені.</span></span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
